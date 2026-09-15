@@ -1,0 +1,31 @@
+# Security — never commit these
+.env
+.env.*
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+google-services.json
+GoogleService-Info.plist
+firebase.json
+serviceAccountKey.json
+
+# Build artifacts
+node_modules/
+.next/
+build/
+dist/
+*.apk
+*.aab
+*.ipa
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.iml
